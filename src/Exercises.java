@@ -16,4 +16,12 @@ public class Exercises {
     }
     return temp;
   }
+
+  public static boolean checkPalindrome(String input) {
+    StringBuilder temp = new StringBuilder();
+    for(int i = input.length()-1; i>=0 ; i--) {
+      temp.append(input.charAt(i));
+    }
+    return input.equals(temp.toString());
+  }
 }
